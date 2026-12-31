@@ -1,0 +1,4 @@
+/alarm/*
+  Content-Type: text/calendar; charset=utf-8
+/manifest.webmanifest
+  Content-Type: application/manifest+json
